@@ -1,9 +1,7 @@
 <h1 align="center">D²M-GS</h1>
 <h3 align="center">Diffusion-Driven Few-to-Multiple Gaussian Splatting</h3>
 
-<p align="center">
-  Guangmin Gao, Guilong Zhang, Wenyu Chen, Shuxun Liu, Pengfei Liu, Huaici Zhao, Ronghua Zhang
-</p>
+
 <p align="center">
   已被 <b>IEEE Transactions on Visualization and Computer Graphics (TVCG)</b> 接收
 </p>
